@@ -16,6 +16,9 @@ Berikut hasil Assignment Day 29 - TestNG Test Runner, Assertions, Data-Driven Te
 
 ### **3. Data-Driven Testing**
 * Cek code disini : src/test/java/tests/LoginTest.java & src/test/resources/suites/datadriven.xml
+* Run Terminal (Windows) : ./gradlew clean test -Psuite="datadriven.xml"
+* Run Terminal (macOS/Linux) : ./gradlew clean test -Psuite=datadriven.xml
+* Cek Hasil Test (Reports) disini : build>reports>tests>test>index.html 
 
 
 

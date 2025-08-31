@@ -1,5 +1,6 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
 <suite name="DataDrivenSuite">
+    <parameter name="browser" value="chrome"/>
     <test name="Login Data-Driven">
         <classes>
             <class name="tests.LoginTest"/>
